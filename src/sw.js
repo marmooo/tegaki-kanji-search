@@ -1,4 +1,4 @@
-const cacheName = "2025-12-28 00:00";
+const cacheName = "2026-04-07 00:00";
 const urlsToCache = [
   "/tegaki-kanji-search/index.js",
   "/tegaki-kanji-search/worker.js",
